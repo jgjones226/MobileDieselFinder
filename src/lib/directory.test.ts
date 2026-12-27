@@ -4,7 +4,9 @@ import { CORRIDORS } from "./corridors";
 import { GUIDES } from "./guides";
 import { searchDirectory } from "./search";
 import { SERVICES } from "./services";
+import { shopsForCity, shopsForCorridor, VERIFIED_SHOPS } from "./shops";
 import { validateSubmission } from "./submissions";
+import sourceShops from "../data/verified-shops.json";
 
 const PHONE_RE = /(?:\+?1[-.\s]?)?(?:\(?\d{3}\)?[-.\s]?)\d{3}[-.\s]?\d{4}/;
 
@@ -41,5 +43,25 @@ describe("directory data integrity", () => {
   it("rejects incomplete shop submissions", () => {
     const result = validateSubmission({ shopName: "A" });
     expect(result.ok).toBe(false);
+  });
+
+  it("loads all 40 verified shops without changing contact fields", () => {
+    expect(VERIFIED_SHOPS).toHaveLength(40);
+    expect(sourceShops).toHaveLength(40);
+    expect(VERIFIED_SHOPS).toEqual(sourceShops);
+    const cities = new Set(VERIFIED_SHOPS.map((shop) => `${shop.state_slug}/${shop.city_slug}`));
+    expect(cities.size).toBe(18);
+    expect(shopsForCity("mo", "kansas-city")).toHaveLength(3);
+    expect(shopsForCorridor("i-70").length).toBeGreaterThan(0);
+    for (const shop of VERIFIED_SHOPS) {
+      expect(shop.phone).toMatch(PHONE_RE);
+      expect(shop.website.startsWith("https://")).toBe(true);
+      expect(shop.source_url.startsWith("https://")).toBe(true);
+      expect(shop.hours).toBe("24/7");
+    }
+  });
+
+  it("surfaces verified shops in emergency search", () => {
+    expect(searchDirectory("Tobson").some((hit) => hit.kind === "shop")).toBe(true);
   });
 });

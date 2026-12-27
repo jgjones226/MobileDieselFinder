@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
+import { ShopResults } from "@/components/ShopResults";
 import { cityPath, getCityByKey } from "@/lib/cities";
 import { CORRIDORS, getCorridor } from "@/lib/corridors";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/jsonld";
 import { SERVICES } from "@/lib/services";
+import { shopCountForCity, shopsForCorridor } from "@/lib/shops";
 
 export function generateStaticParams() {
   return CORRIDORS.map((corridor) => ({ slug: corridor.slug }));
@@ -42,6 +44,7 @@ export default async function CorridorPage({
   const cities = corridor.cities
     .map((key) => getCityByKey(key))
     .filter((city) => city !== undefined);
+  const shops = shopsForCorridor(corridor.slug);
 
   return (
     <article className="space-y-8">
@@ -60,7 +63,12 @@ export default async function CorridorPage({
         </p>
         <h1 className="mt-2 text-3xl font-black text-white sm:text-4xl">{corridor.title}</h1>
         <p className="mt-3 max-w-3xl leading-7 text-slate-200">{corridor.summary}</p>
+        <p className="mt-3 text-sm font-bold text-amber">
+          {shops.length} verified 24/7 shop{shops.length === 1 ? "" : "s"} on this corridor
+        </p>
       </header>
+
+      <ShopResults title={`Verified shops along ${corridor.name}`} shops={shops} />
 
       <section>
         <h2 className="text-2xl font-black text-white">Key cities and exits</h2>
@@ -80,6 +88,9 @@ export default async function CorridorPage({
               className="inline-flex min-h-11 items-center rounded-full bg-cobalt px-3 text-sm font-bold text-white no-underline"
             >
               {city.name}, {city.state.toUpperCase()}
+              {shopCountForCity(city.state, city.slug) > 0
+                ? ` · ${shopCountForCity(city.state, city.slug)} shops`
+                : ""}
             </Link>
           ))}
         </div>

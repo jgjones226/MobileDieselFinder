@@ -2,13 +2,16 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import { ShopCard } from "@/components/ShopCard";
 import { searchDirectory } from "@/lib/search";
 import { SERVICES } from "@/lib/services";
+import { searchShops } from "@/lib/shops";
 
 export function EmergencySearch({ initialQuery = "" }: { initialQuery?: string }) {
   const router = useRouter();
   const [query, setQuery] = useState(initialQuery);
   const hits = useMemo(() => searchDirectory(query), [query]);
+  const shops = useMemo(() => searchShops(query).slice(0, 6), [query]);
 
   function go(href: string) {
     router.push(href);
@@ -77,6 +80,16 @@ export function EmergencySearch({ initialQuery = "" }: { initialQuery?: string }
             ))
           )}
         </ul>
+      )}
+      {shops.length > 0 && (
+        <div className="mt-4 space-y-3">
+          <p className="text-sm font-bold text-amber">
+            {shops.length} matching verified shop{shops.length === 1 ? "" : "s"}
+          </p>
+          {shops.map((shop) => (
+            <ShopCard key={`${shop.name}-${shop.phone}`} shop={shop} />
+          ))}
+        </div>
       )}
     </section>
   );

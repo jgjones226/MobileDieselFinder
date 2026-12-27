@@ -10,7 +10,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/list-your-shop" },
 };
 
-export default function ListYourShopPage() {
+export default async function ListYourShopPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ claim?: string }>;
+}) {
+  const params = await searchParams;
+  const claimName = params.claim?.trim() ?? "";
+
   return (
     <div className="space-y-6">
       <JsonLd
@@ -26,7 +33,12 @@ export default function ListYourShopPage() {
         Corridor Placement is $79/mo on the founding partner waitlist. Nothing
         goes live until it is reviewed.
       </p>
-      <ShopForm />
+      {claimName !== "" && (
+        <p className="rounded-lg border border-amber/40 bg-slate px-4 py-3 text-sm text-slate-200">
+          Claiming listing for <strong className="text-amber">{claimName}</strong>.
+        </p>
+      )}
+      <ShopForm defaultShopName={claimName} />
     </div>
   );
 }

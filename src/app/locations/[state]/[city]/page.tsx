@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CityShopDirectory } from "@/components/CityShopDirectory";
 import { ExampleListing } from "@/components/ExampleListing";
 import { JsonLd } from "@/components/JsonLd";
 import { ServiceTags } from "@/components/ServiceTags";
 import { CITIES, cityPath, getCity } from "@/lib/cities";
 import { getCorridor } from "@/lib/corridors";
-import { breadcrumbJsonLd, faqJsonLd } from "@/lib/jsonld";
+import { breadcrumbJsonLd, faqJsonLd, shopJsonLd } from "@/lib/jsonld";
+import { shopsForCity } from "@/lib/shops";
 
 export function generateStaticParams() {
   return CITIES.map((city) => ({ state: city.state, city: city.slug }));
@@ -39,6 +41,7 @@ export default async function CityPage({
   const city = getCity(state, slug);
   if (!city) notFound();
 
+  const shops = shopsForCity(city.state, city.slug);
   const faqs = [
     {
       question: `Where do truck breakdowns happen around ${city.name}?`,
@@ -47,7 +50,9 @@ export default async function CityPage({
     {
       question: `Are there live shop phone numbers on this ${city.name} page?`,
       answer:
-        "Not yet. Founding shop spots are open. Any preview card is labeled Example Listing and does not include a fake phone number, address, or reviews.",
+        shops.length > 0
+          ? `Yes. This page lists ${shops.length} verified 24/7 shops with the phone numbers and websites from their public listings.`
+          : "Not yet. Founding shop spots are open. Any preview card is labeled Example Listing and does not include a fake phone number, address, or reviews.",
     },
   ];
 
@@ -60,6 +65,9 @@ export default async function CityPage({
         ])}
       />
       <JsonLd data={faqJsonLd(faqs)} />
+      {shops.map((shop) => (
+        <JsonLd key={`${shop.name}-${shop.phone}`} data={shopJsonLd(shop)} />
+      ))}
 
       <header className="rounded-xl border border-amber/30 bg-slate p-5">
         <p className="text-sm font-black uppercase tracking-widest text-amber">
@@ -69,6 +77,11 @@ export default async function CityPage({
           24/7 Mobile Diesel Repair in {city.name}, {city.state.toUpperCase()}
         </h1>
         <p className="mt-3 max-w-3xl leading-7 text-slate-200">{city.freightContext}</p>
+        {shops.length > 0 && (
+          <p className="mt-3 text-sm font-bold text-amber">
+            {shops.length} verified 24/7 shop{shops.length === 1 ? "" : "s"} listed
+          </p>
+        )}
       </header>
 
       <section>
@@ -105,7 +118,11 @@ export default async function CityPage({
         </ul>
       </section>
 
-      <ServiceTags cityName={city.name} />
+      {shops.length > 0 ? (
+        <CityShopDirectory cityName={city.name} shops={shops} />
+      ) : (
+        <ServiceTags cityName={city.name} />
+      )}
 
       <section>
         <h2 className="text-2xl font-black text-white">Local triage tips</h2>
@@ -121,8 +138,9 @@ export default async function CityPage({
           Founding Shop Spots Open in {city.name}
         </h2>
         <p className="mt-2 text-slate-300">
-          No approved shops are listed for {city.name} yet. Claim a free standard
-          listing or join the Featured $79/mo founding partner waitlist.
+          {shops.length > 0
+            ? `Verified shops are listed above. Additional founding spots are still open in ${city.name}.`
+            : `No approved shops are listed for ${city.name} yet. Claim a free standard listing or join the Featured $79/mo founding partner waitlist.`}
         </p>
         <Link
           href="/list-your-shop"
@@ -132,7 +150,7 @@ export default async function CityPage({
         </Link>
       </section>
 
-      <ExampleListing cityName={city.name} />
+      {shops.length === 0 && <ExampleListing cityName={city.name} />}
 
       <section>
         <h2 className="text-2xl font-black text-white">{city.name} FAQs</h2>

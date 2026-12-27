@@ -29,6 +29,24 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
   };
 }
 
+export function shopJsonLd(shop: {
+  name: string;
+  phone: string;
+  website: string;
+  city: string;
+  state: string;
+  coverage_note: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": ["AutoRepair", "LocalBusiness"],
+    name: shop.name,
+    telephone: shop.phone,
+    url: shop.website,
+    areaServed: `${shop.city}, ${shop.state}`,
+  };
+}
+
 export function faqJsonLd(faqs: { question: string; answer: string }[]) {
   return {
     "@context": "https://schema.org",

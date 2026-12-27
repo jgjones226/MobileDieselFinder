@@ -1,12 +1,13 @@
 import { CITIES, cityPath, matchCities } from "./cities";
 import { CORRIDORS, matchCorridors } from "./corridors";
 import { matchServices, SERVICES } from "./services";
+import { searchShops, shopCityPath } from "./shops";
 
 export type SearchHit = {
   href: string;
   title: string;
   detail: string;
-  kind: "city" | "corridor" | "service" | "guide";
+  kind: "city" | "corridor" | "service" | "guide" | "shop";
 };
 
 export function searchDirectory(query: string): SearchHit[] {
@@ -35,10 +36,19 @@ export function searchDirectory(query: string): SearchHit[] {
 
   for (const service of matchServices(q)) {
     hits.push({
-      href: `/?service=${service.slug}#cities`,
+      href: `/?service=${service.slug}#shops`,
       title: service.name,
       detail: service.short,
       kind: "service",
+    });
+  }
+
+  for (const shop of searchShops(q).slice(0, 8)) {
+    hits.push({
+      href: shopCityPath(shop),
+      title: shop.name,
+      detail: `${shop.city}, ${shop.state} · ${shop.phone}`,
+      kind: "shop",
     });
   }
 
@@ -79,5 +89,5 @@ export function searchDirectory(query: string): SearchHit[] {
     }
   }
 
-  return hits.slice(0, 16);
+  return hits.slice(0, 20);
 }

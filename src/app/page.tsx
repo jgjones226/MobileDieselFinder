@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { EmergencySearch } from "@/components/EmergencySearch";
 import { JsonLd } from "@/components/JsonLd";
+import { ShopResults } from "@/components/ShopResults";
 import { TriageChecklist } from "@/components/TriageChecklist";
 import { CITIES, cityPath } from "@/lib/cities";
 import { CORRIDORS } from "@/lib/corridors";
 import { faqJsonLd, websiteJsonLd } from "@/lib/jsonld";
 import { SERVICES } from "@/lib/services";
+import { searchShops, shopCountForCity, shopCountForCorridor, VERIFIED_SHOPS } from "@/lib/shops";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -24,7 +26,7 @@ const HOME_FAQS = [
   {
     question: "Are the shop listings real businesses?",
     answer:
-      "City pages currently show founding-shop openings and a clearly labeled Example Listing. We do not invent phone numbers, street addresses, or reviews.",
+      "Verified city pages list real 24/7 shops with the phone numbers and websites from their public listings. Cities without verified shops yet show a founding-shop CTA and a labeled Example Listing. We do not invent phones, addresses, or reviews.",
   },
   {
     question: "How do I brief a roadside tech?",
@@ -40,6 +42,7 @@ export default async function HomePage({
 }) {
   const params = await searchParams;
   const service = SERVICES.find((item) => item.slug === params.service);
+  const matchedShops = searchShops(params.q ?? "", params.service);
 
   return (
     <div className="space-y-10">
@@ -63,9 +66,18 @@ export default async function HomePage({
 
       {service && (
         <p className="rounded-lg border border-cobalt/50 bg-slate px-4 py-3 text-sm">
-          Filtering for <strong className="text-amber">{service.name}</strong>. Open a
-          city page for local corridor context.
+          Filtering for <strong className="text-amber">{service.name}</strong>. Matching
+          verified shops are listed below.
         </p>
+      )}
+
+      {(params.q || service) && (
+        <div id="shops">
+          <ShopResults
+            title={service ? `Verified shops for ${service.name}` : "Matching verified shops"}
+            shops={matchedShops}
+          />
+        </div>
       )}
 
       <section>
@@ -79,6 +91,9 @@ export default async function HomePage({
             >
               <span className="text-2xl font-black text-amber">{corridor.name}</span>
               <span className="text-xs font-semibold text-slate-300">{corridor.region}</span>
+              <span className="mt-1 text-xs font-bold text-white">
+                {shopCountForCorridor(corridor.slug)} verified shops
+              </span>
             </Link>
           ))}
         </div>
@@ -87,8 +102,8 @@ export default async function HomePage({
       <section id="cities">
         <h2 className="text-2xl font-black text-white">Top trucking hub cities</h2>
         <p className="mt-2 text-sm text-slate-300">
-          {CITIES.length} freight hubs with local corridor context. Founding shop
-          spots are open.
+          {CITIES.length} freight hubs with local corridor context. {VERIFIED_SHOPS.length}{" "}
+          verified 24/7 shops are listed across 18 hubs.
         </p>
         <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
           {CITIES.map((city) => (
@@ -100,6 +115,9 @@ export default async function HomePage({
               <span className="font-bold text-white">{city.name}</span>
               <span className="text-xs uppercase tracking-wide text-amber">
                 {city.state} · {city.corridors[0]?.toUpperCase()}
+                {shopCountForCity(city.state, city.slug) > 0
+                  ? ` · ${shopCountForCity(city.state, city.slug)} shops`
+                  : ""}
               </span>
             </Link>
           ))}
