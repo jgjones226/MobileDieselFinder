@@ -23,11 +23,39 @@ npm run dev
 
 Shop submissions use Postgres when `DATABASE_URL` is set. Locally the app uses PGlite.
 
-`/admin/submissions` requires `ADMIN_SUBMISSIONS_TOKEN`. On a published app that value is generated as an app secret. Locally, if the variable is unset, the review view uses a development fallback so the form can be tested.
+`/admin/submissions` requires `ADMIN_SUBMISSIONS_TOKEN`. On a published app that value is generated as an app secret. Locally, if the variable is unset, the review view uses a development fallback so the form can be tested. Production and Cloudflare Workers fail closed when the token is missing.
+
+Canonical URLs use `NEXT_PUBLIC_SITE_URL` when it is set, otherwise `https://mobiledieselfinder.com`.
 
 ## Scripts
 
-- `npm run dev` — local server
+- `npm run dev` — local Next.js server
 - `npm test` — data integrity tests
 - `npm run lint` — ESLint
-- `npm run build` — production build and migrations
+- `npm run build` — Next.js production build and Postgres migrations
+
+## Cloudflare Workers (Free)
+
+This app can also run on Cloudflare Workers with vinext. Existing Next.js scripts stay in place.
+
+```bash
+npm run build:vinext
+npm run db:migrate:d1:local
+npm run start:vinext
+```
+
+Deploy and remote D1 migrations:
+
+```bash
+npx cf auth login
+npm run db:migrate:d1
+npm run deploy:cloudflare
+```
+
+Set the admin secret before production traffic:
+
+```bash
+npx cf workers secrets update ADMIN_SUBMISSIONS_TOKEN
+```
+
+The Worker is named `mobiledieselfinder` and binds D1 database `mobiledieselfinder` as `DB`. Directory pages are prerendered and served as static assets. Custom domains `mobiledieselfinder.com` and `www.mobiledieselfinder.com` attach on deploy once the zone is active; `www` redirects to `https://mobiledieselfinder.com`.

@@ -1,4 +1,4 @@
-import { requestIsSameOrigin } from "@/lib/admin-auth";
+import { clientIp, requestIsSameOrigin } from "@/lib/admin-auth";
 import { insertSubmission, validateSubmission } from "@/lib/submissions";
 
 const hits = new Map<string, { count: number; resetAt: number }>();
@@ -19,7 +19,7 @@ export async function POST(request: Request) {
     return Response.json({ error: "Forbidden" }, { status: 403 });
   }
 
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
+  const ip = clientIp(request);
   if (rateLimited(ip)) {
     return Response.json({ error: "Too many submissions. Try later." }, { status: 429 });
   }

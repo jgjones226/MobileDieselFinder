@@ -82,7 +82,7 @@ export async function listSubmissions(): Promise<ShopSubmission[]> {
     phone: string;
     email: string;
     coverage: string;
-    services: string[];
+    services: string[] | string;
     listing_tier: ListingTier;
     notes: string;
     status: string;
@@ -101,9 +101,19 @@ export async function listSubmissions(): Promise<ShopSubmission[]> {
     phone: row.phone,
     email: row.email,
     coverage: row.coverage,
-    services: row.services,
+    services: parseServices(row.services),
     listingTier: row.listing_tier,
     notes: row.notes,
     status: row.status,
   }));
+}
+
+function parseServices(value: string[] | string): string[] {
+  if (Array.isArray(value)) return value;
+  try {
+    const parsed = JSON.parse(value) as unknown;
+    return Array.isArray(parsed) ? parsed.map((item) => String(item)) : [];
+  } catch {
+    return [];
+  }
 }
