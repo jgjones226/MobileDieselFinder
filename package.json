@@ -7,26 +7,42 @@
     "build": "next build --turbopack && node scripts/migrate.mjs",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy",
+    "deploy:cloudflare": "npm run build:vinext && vinext-cloudflare deploy",
+    "db:migrate:d1": "cf d1 migrations apply 5a198c9b-af1a-43f5-8c25-96c42ff82167 --dir ./migrations-d1",
+    "db:migrate:d1:local": "cf d1 migrations apply 5a198c9b-af1a-43f5-8c25-96c42ff82167 --dir ./migrations-d1 --local"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.4",
+    "@vinext/cloudflare": "^1.5.1",
     "next": "15.5.9",
     "pg": "^8.23.1",
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-server-dom-webpack": "^19.3.1",
+    "vinext": "^1.4.9"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.4.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.9",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^3.2.4"
-  }
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12"
+  },
+  "type": "module"
 }

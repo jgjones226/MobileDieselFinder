@@ -27,7 +27,7 @@ export async function POST(request: Request) {
   jar.set(ADMIN_COOKIE, signAdminSession(token), {
     httpOnly: true,
     sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
+    secure: new URL(request.url).protocol === "https:",
     path: "/",
     maxAge: 60 * 60 * 12,
   });
