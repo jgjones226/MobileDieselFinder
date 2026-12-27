@@ -1,0 +1,948 @@
+[
+  {
+    "name": "Tobson Fleet Services",
+    "city": "Kansas City",
+    "state": "MO",
+    "city_slug": "kansas-city",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-35",
+      "i-29"
+    ],
+    "phone": "(816) 400-7828",
+    "website": "https://www.tobsonfleet.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Based in Smithville, MO; serves the Kansas City metro on both sides of the state line, including the I-70 and I-35 corridors.",
+    "source_url": "https://www.tobsonfleet.com/emergency"
+  },
+  {
+    "name": "Us and a Truck Mobile Repair",
+    "city": "Kansas City",
+    "state": "MO",
+    "city_slug": "kansas-city",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-35",
+      "i-29"
+    ],
+    "phone": "(816) 577-0070",
+    "website": "https://usandatruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Engine Diagnostics",
+      "DPF Regen"
+    ],
+    "coverage_note": "Mobile-only business based in Kansas City, MO; covers the Kansas City metro on both sides of the state line.",
+    "source_url": "https://usandatruckrepair.com/"
+  },
+  {
+    "name": "Crossroads Fleet Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "city_slug": "kansas-city",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-35",
+      "i-29"
+    ],
+    "phone": "(816) 708-7694",
+    "website": "https://www.crfleet.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Trailer Repair",
+      "Brake Repair",
+      "Cooling System Repair"
+    ],
+    "coverage_note": "Based in Belton, MO; provides roadside assistance and mobile truck repair in Kansas City and up to 100 miles from its shop.",
+    "source_url": "https://www.crfleet.com/services/mobile-services"
+  },
+  {
+    "name": "AEA Towing & Road Service",
+    "city": "St. Louis",
+    "state": "MO",
+    "city_slug": "st-louis",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-55",
+      "i-44"
+    ],
+    "phone": "(314) 398-3217",
+    "website": "https://aeatowingstlouis.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Engine Diagnostics",
+      "Semi Tire & Wheel",
+      "Trailer Repair",
+      "Mobile Welding"
+    ],
+    "coverage_note": "Serves St. Louis, St. Louis County, and St. Charles County.",
+    "source_url": "https://aeatowingstlouis.com/mobile-truck-repair"
+  },
+  {
+    "name": "Leath Road Warriors",
+    "city": "St. Louis",
+    "state": "MO",
+    "city_slug": "st-louis",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-55",
+      "i-44"
+    ],
+    "phone": "(314) 461-2340",
+    "website": "https://www.leath-road-warriors-truck-repair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Semi Tire & Wheel",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Based in St. Louis; provides mobile service across St. Louis and about 60 miles around it.",
+    "source_url": "https://www.leath-road-warriors-truck-repair.com/"
+  },
+  {
+    "name": "McCallon's Diesel Services",
+    "city": "St. Louis",
+    "state": "MO",
+    "city_slug": "st-louis",
+    "state_slug": "mo",
+    "corridors": [
+      "i-70",
+      "i-55",
+      "i-44"
+    ],
+    "phone": "(314) 400-1142",
+    "website": "https://mccallonsdiesel.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Brakes & Suspension",
+      "Electrical Repair",
+      "Trailer Repair",
+      "DOT Inspections"
+    ],
+    "coverage_note": "Serves the St. Louis metro area, with emergency roadside assistance including I-70, I-44, and I-55.",
+    "source_url": "https://mccallonsdiesel.com/st-louis-mobile-diesel-mechanic/"
+  },
+  {
+    "name": "NTX Diesel Repair",
+    "city": "Dallas",
+    "state": "TX",
+    "city_slug": "dallas",
+    "state_slug": "tx",
+    "corridors": [
+      "i-35",
+      "i-20",
+      "i-30"
+    ],
+    "phone": "(469) 679-4514",
+    "website": "https://ntxdieselrepairllc.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF Regen",
+      "Semi Tire & Wheel",
+      "Brake Repair",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Based in Denton, TX; runs 24/7 road service across Denton and Dallas–Fort Worth.",
+    "source_url": "https://ntxdieselrepairllc.com/"
+  },
+  {
+    "name": "Escamilla 24HR Semi Road Service",
+    "city": "Dallas",
+    "state": "TX",
+    "city_slug": "dallas",
+    "state_slug": "tx",
+    "corridors": [
+      "i-35",
+      "i-20",
+      "i-30"
+    ],
+    "phone": "(469) 213-1849",
+    "website": "https://www.etstruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Tire & Wheel",
+      "Engine Diagnostics",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Provides emergency truck repair for semi-trucks, trailers, and heavy-duty vehicles across Dallas–Fort Worth.",
+    "source_url": "https://www.etstruckrepair.com/"
+  },
+  {
+    "name": "TX Mobile Truck Repair",
+    "city": "Dallas",
+    "state": "TX",
+    "city_slug": "dallas",
+    "state_slug": "tx",
+    "corridors": [
+      "i-35",
+      "i-20",
+      "i-30"
+    ],
+    "phone": "(469) 829-7380",
+    "website": "https://www.txmobiletruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "DPF Regen",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Provides mobile truck repair in Dallas, Fort Worth, Arlington, Irving, and Denton.",
+    "source_url": "https://www.txmobiletruckrepair.com/"
+  },
+  {
+    "name": "Ares Diesel Repair",
+    "city": "Houston",
+    "state": "TX",
+    "city_slug": "houston",
+    "state_slug": "tx",
+    "corridors": [
+      "i-10",
+      "i-45"
+    ],
+    "phone": "(866) 993-8589",
+    "website": "https://aresdiesel.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Mobile Diesel Repair"
+    ],
+    "coverage_note": "Serves Greater Houston, including North Houston, Aldine, and Baytown, and major routes such as I-10 and I-45.",
+    "source_url": "https://aresdiesel.com/"
+  },
+  {
+    "name": "American Towing & Truck Repair LLC",
+    "city": "Houston",
+    "state": "TX",
+    "city_slug": "houston",
+    "state_slug": "tx",
+    "corridors": [
+      "i-10",
+      "i-45"
+    ],
+    "phone": "(713) 823-0003",
+    "website": "https://www.atandtr.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Tire & Wheel",
+      "Fuel Delivery",
+      "Heavy-Duty Towing"
+    ],
+    "coverage_note": "Provides 24/7 emergency dispatch across Houston and Harris County, including mobile diesel repair.",
+    "source_url": "https://www.atandtr.com/"
+  },
+  {
+    "name": "O'Hare Towing",
+    "city": "Chicago",
+    "state": "IL",
+    "city_slug": "chicago",
+    "state_slug": "il",
+    "corridors": [
+      "i-80",
+      "i-90",
+      "i-55"
+    ],
+    "phone": "(800) 227-6890",
+    "website": "https://oharetowing.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Air Brakes",
+      "DPF/DEF Service",
+      "Heavy-Duty Towing"
+    ],
+    "coverage_note": "Provides mobile diesel repair throughout the Greater Chicagoland area; the listed number is its 24/7 emergency dispatch line.",
+    "source_url": "https://oharetowing.com/services/mobile-diesel-repair/"
+  },
+  {
+    "name": "A/R Sparks Heavy Towing Inc",
+    "city": "Chicago",
+    "state": "IL",
+    "city_slug": "chicago",
+    "state_slug": "il",
+    "corridors": [
+      "i-80",
+      "i-90",
+      "i-55"
+    ],
+    "phone": "(708) 972-6242",
+    "website": "https://arsparkstowing.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Heavy-Duty Towing"
+    ],
+    "coverage_note": "Provides 24/7 mobile semi roadside service throughout Chicagoland; has locations in Alsip, IL and Hammond, IN.",
+    "source_url": "https://arsparkstowing.com/mobile-semi-roadside-service/"
+  },
+  {
+    "name": "George's Truck Repair",
+    "city": "Chicago",
+    "state": "IL",
+    "city_slug": "chicago",
+    "state_slug": "il",
+    "corridors": [
+      "i-80",
+      "i-90",
+      "i-55"
+    ],
+    "phone": "(773) 512-0659",
+    "website": "https://georgestruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Trailer Repair",
+      "Semi Tire & Wheel",
+      "Transmission Repair"
+    ],
+    "coverage_note": "Serves Chicago and the surrounding Chicagoland area, including I-294, I-94, I-90, I-55, and I-57.",
+    "source_url": "https://georgestruckrepair.com/"
+  },
+  {
+    "name": "Road X",
+    "city": "Indianapolis",
+    "state": "IN",
+    "city_slug": "indianapolis",
+    "state_slug": "in",
+    "corridors": [
+      "i-70",
+      "i-65"
+    ],
+    "phone": "(317) 551-5253",
+    "website": "https://www.roadxtruckrepair.net/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Trailer Repair",
+      "Engine Diagnostics",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Provides mobile repair for medium-duty and heavy-duty trucks across Indianapolis and Central Indiana, including I-70, I-65, and I-465.",
+    "source_url": "https://www.roadxtruckrepair.net/"
+  },
+  {
+    "name": "On-Time Mobile Truck Repair",
+    "city": "Indianapolis",
+    "state": "IN",
+    "city_slug": "indianapolis",
+    "state_slug": "in",
+    "corridors": [
+      "i-70",
+      "i-65"
+    ],
+    "phone": "(317) 458-5147",
+    "website": "https://www.ontimemobiletruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Tire & Wheel",
+      "Trailer Repair",
+      "Transmission Repair"
+    ],
+    "coverage_note": "Based in Indianapolis; provides mobile diesel, tire, and trailer repair in Indianapolis and surrounding cities.",
+    "source_url": "https://www.ontimemobiletruckrepair.com/mobile-diesel-repair.html"
+  },
+  {
+    "name": "Truck N Trailer Roadside",
+    "city": "Columbus",
+    "state": "OH",
+    "city_slug": "columbus",
+    "state_slug": "oh",
+    "corridors": [
+      "i-70",
+      "i-71"
+    ],
+    "phone": "(614) 423-6164",
+    "website": "https://www.truckntrailerroadside.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Service",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Serves Columbus and surrounding communities including Hilliard, Dublin, Worthington, Delaware, Westerville, and Gahanna.",
+    "source_url": "https://www.truckntrailerroadside.com/service"
+  },
+  {
+    "name": "Capital Towing & Recovery",
+    "city": "Columbus",
+    "state": "OH",
+    "city_slug": "columbus",
+    "state_slug": "oh",
+    "corridors": [
+      "i-70",
+      "i-71"
+    ],
+    "phone": "(614) 272-1800",
+    "website": "https://capitaltowing.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Fuel Delivery",
+      "Heavy-Duty Towing"
+    ],
+    "coverage_note": "Serves Columbus and surrounding areas including New Albany, Dublin, Grove City, Hilliard, Westerville, Delaware, and Pickerington.",
+    "source_url": "https://capitaltowing.com/"
+  },
+  {
+    "name": "Yourway Diesel Repair",
+    "city": "Memphis",
+    "state": "TN",
+    "city_slug": "memphis",
+    "state_slug": "tn",
+    "corridors": [
+      "i-40",
+      "i-55"
+    ],
+    "phone": "(901) 281-9568",
+    "website": "https://yourwaydieselrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF/DEF Regen",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Serves Memphis and nearby areas including Lakeland, Bartlett, Southaven, Olive Branch, and West Memphis, with roadside service on I-40 and I-55.",
+    "source_url": "https://yourwaydieselrepair.com/"
+  },
+  {
+    "name": "United Diesel Power",
+    "city": "Memphis",
+    "state": "TN",
+    "city_slug": "memphis",
+    "state_slug": "tn",
+    "corridors": [
+      "i-40",
+      "i-55"
+    ],
+    "phone": "(901) 619-4344",
+    "website": "https://uniteddieselpower.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Tire & Wheel",
+      "Fuel Delivery",
+      "Welding",
+      "Heavy-Duty Towing"
+    ],
+    "coverage_note": "Provides mobile roadside diesel repair within 100 miles of its Memphis location.",
+    "source_url": "https://uniteddieselpower.com/diesel-roadside-services/"
+  },
+  {
+    "name": "A Anytime Anywhere 24 Hour Mobile Truck Repair of Georgia, LLC",
+    "city": "Atlanta",
+    "state": "GA",
+    "city_slug": "atlanta",
+    "state_slug": "ga",
+    "corridors": [
+      "i-75",
+      "i-85",
+      "i-20"
+    ],
+    "phone": "(800) 646-1307",
+    "website": "https://anytime24hour.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Air Brakes",
+      "Electrical Repair",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Mobile-only truck and trailer repair across Metro Atlanta and Middle Georgia.",
+    "source_url": "https://anytime24hour.com/"
+  },
+  {
+    "name": "Reyes Elite Fleet Services",
+    "city": "Atlanta",
+    "state": "GA",
+    "city_slug": "atlanta",
+    "state_slug": "ga",
+    "corridors": [
+      "i-75",
+      "i-85",
+      "i-20"
+    ],
+    "phone": "(470) 430-9057",
+    "website": "https://reyeselitefleetservices.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Tire & Wheel",
+      "Brakes & Air Systems",
+      "Electrical Repair",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Mobile-only service within a 90-mile radius of Atlanta and a 90-mile radius of Macon.",
+    "source_url": "https://reyeselitefleetservices.com/"
+  },
+  {
+    "name": "Colorado Truck Repair",
+    "city": "Denver",
+    "state": "CO",
+    "city_slug": "denver",
+    "state_slug": "co",
+    "corridors": [
+      "i-70",
+      "i-25"
+    ],
+    "phone": "(720) 362-0089",
+    "website": "https://www.cotruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Air Brakes",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Based in Arvada, CO; provides mobile service across Arvada, Wheat Ridge, and the Denver metro, along I-70 and I-25.",
+    "source_url": "https://www.cotruckrepair.com/"
+  },
+  {
+    "name": "Diesel Repair Denver",
+    "city": "Denver",
+    "state": "CO",
+    "city_slug": "denver",
+    "state_slug": "co",
+    "corridors": [
+      "i-70",
+      "i-25"
+    ],
+    "phone": "(720) 477-7781",
+    "website": "https://www.dieselrepairdenver.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Engine Diagnostics",
+      "DPF Regen",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Provides 24/7 mobile and on-site diesel repair for medium- and heavy-duty trucks, including semi-trucks, in Denver.",
+    "source_url": "https://www.dieselrepairdenver.com/mobile-truck-repair-denver-co"
+  },
+  {
+    "name": "Road Wrench",
+    "city": "Phoenix",
+    "state": "AZ",
+    "city_slug": "phoenix",
+    "state_slug": "az",
+    "corridors": [
+      "i-10",
+      "i-17"
+    ],
+    "phone": "(480) 849-5261",
+    "website": "https://roadwrench.us/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Serves the Phoenix metro, including Gilbert, Chandler, Mesa, Phoenix, Glendale, Goodyear, Avondale, Buckeye, Queen Creek, and Eloy.",
+    "source_url": "https://roadwrench.us/"
+  },
+  {
+    "name": "OnSite Truck & Equipment Repair",
+    "city": "Phoenix",
+    "state": "AZ",
+    "city_slug": "phoenix",
+    "state_slug": "az",
+    "corridors": [
+      "i-10",
+      "i-17"
+    ],
+    "phone": "(602) 978-2555",
+    "website": "https://www.onsitetruckaz.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Semi Truck Repair",
+      "Engine Diagnostics",
+      "Preventive Maintenance"
+    ],
+    "coverage_note": "Based in Phoenix; offers 24-hour emergency road service and serves Phoenix, Glendale, Mesa, Scottsdale, Tempe, and Tolleson.",
+    "source_url": "https://www.onsitetruckaz.com/services"
+  },
+  {
+    "name": "Precision Truck & Trailer Repair",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "city_slug": "salt-lake-city",
+    "state_slug": "ut",
+    "corridors": [
+      "i-80",
+      "i-15"
+    ],
+    "phone": "(801) 977-0891",
+    "website": "https://www.precisiontruckut.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Engine Diagnostics",
+      "Trailer Repair",
+      "DOT Inspections",
+      "Preventive Maintenance"
+    ],
+    "coverage_note": "Family-owned heavy-duty diesel and trailer repair business in Salt Lake City, with 24/7 mobile service.",
+    "source_url": "https://www.precisiontruckut.com/"
+  },
+  {
+    "name": "Salt Lake Mobile Truck Repair",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "city_slug": "salt-lake-city",
+    "state_slug": "ut",
+    "corridors": [
+      "i-80",
+      "i-15"
+    ],
+    "phone": "(385) 200-3656",
+    "website": "https://rrproroadside.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "DPF Regen",
+      "Air Brakes",
+      "Trailer Repair",
+      "Cooling System Repair"
+    ],
+    "coverage_note": "Serves Salt Lake City, Murray, West Valley City, South Salt Lake, Sandy, and North Salt Lake, including I-15, I-80, and I-215.",
+    "source_url": "https://rrproroadside.com/"
+  },
+  {
+    "name": "Hatcher Mobile Services",
+    "city": "Omaha",
+    "state": "NE",
+    "city_slug": "omaha",
+    "state_slug": "ne",
+    "corridors": [
+      "i-80",
+      "i-29"
+    ],
+    "phone": "(402) 281-0672",
+    "website": "https://www.hatchermobile.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Diagnostics",
+      "Trailer Repair",
+      "Cooling System Repair"
+    ],
+    "coverage_note": "Based in Omaha; mobile technicians are on call 24 hours a day for heavy-duty trucks, trailers, and other diesel vehicles in the Omaha area.",
+    "source_url": "https://www.hatchermobile.com/our-services"
+  },
+  {
+    "name": "Omaha Truck and Trailer Mobile Repair",
+    "city": "Omaha",
+    "state": "NE",
+    "city_slug": "omaha",
+    "state_slug": "ne",
+    "corridors": [
+      "i-80",
+      "i-29"
+    ],
+    "phone": "(402) 953-6739",
+    "website": "https://omahamobilerepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Engine Repair",
+      "Brake Repair",
+      "Electrical Repair",
+      "Semi Tire & Wheel",
+      "DOT Inspections"
+    ],
+    "coverage_note": "Mobile-only service for semi-trucks, trailers, and other vehicles in Omaha, Nebraska.",
+    "source_url": "https://omahamobilerepair.com/"
+  },
+  {
+    "name": "CML Truck and Trailer Repair",
+    "city": "Nashville",
+    "state": "TN",
+    "city_slug": "nashville",
+    "state_slug": "tn",
+    "corridors": [
+      "i-40",
+      "i-65",
+      "i-24"
+    ],
+    "phone": "(629) 206-9018",
+    "website": "https://www.cmltruckandtrailerrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Trailer Repair",
+      "DPF/DEF Service",
+      "DOT Inspections"
+    ],
+    "coverage_note": "Provides mobile truck and trailer repair and 24/7 emergency roadside assistance in Nashville; has two Nashville locations.",
+    "source_url": "https://www.cmltruckandtrailerrepair.com/truck-repair"
+  },
+  {
+    "name": "Howells Diesel Repair",
+    "city": "Nashville",
+    "state": "TN",
+    "city_slug": "nashville",
+    "state_slug": "tn",
+    "corridors": [
+      "i-40",
+      "i-65",
+      "i-24"
+    ],
+    "phone": "(931) 933-1840",
+    "website": "https://howellsdieselrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Engine Diagnostics",
+      "Air Brakes",
+      "Welding"
+    ],
+    "coverage_note": "Based in Clarksville, TN; serves a 100-mile radius including Nashville, TN, and Oak Grove and Hopkinsville, KY.",
+    "source_url": "https://howellsdieselrepair.com/services/semi-truck-mobile-repair/"
+  },
+  {
+    "name": "Mike's Diesel Tech",
+    "city": "Louisville",
+    "state": "KY",
+    "city_slug": "louisville",
+    "state_slug": "ky",
+    "corridors": [
+      "i-65",
+      "i-64",
+      "i-71"
+    ],
+    "phone": "(812) 989-5289",
+    "website": "https://mobiledieseltech.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Trailer Repair",
+      "Welding",
+      "DOT Inspections"
+    ],
+    "coverage_note": "Serves a 60-mile radius around Jeffersonville, IN, including Louisville, KY and Southern Indiana.",
+    "source_url": "https://mobiledieseltech.com/"
+  },
+  {
+    "name": "Superior Truck & Trailer Repair",
+    "city": "Louisville",
+    "state": "KY",
+    "city_slug": "louisville",
+    "state_slug": "ky",
+    "corridors": [
+      "i-65",
+      "i-64",
+      "i-71"
+    ],
+    "phone": "(502) 789-6644",
+    "website": "https://superiortruckandtrailer.net/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Trailer Repair",
+      "Engine Diagnostics",
+      "Air Brakes",
+      "Preventive Maintenance"
+    ],
+    "coverage_note": "Based in Louisville; provides mobile and roadside assistance across Central Kentucky and Southern Indiana.",
+    "source_url": "https://superiortruckandtrailer.net/"
+  },
+  {
+    "name": "Diesel Doctors, LLC",
+    "city": "Charlotte",
+    "state": "NC",
+    "city_slug": "charlotte",
+    "state_slug": "nc",
+    "corridors": [
+      "i-85",
+      "i-77"
+    ],
+    "phone": "(704) 921-2100",
+    "website": "https://www.dieseldoctorsnc.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Trailer Repair",
+      "Semi Tire & Wheel"
+    ],
+    "coverage_note": "Based near I-85 Exit 36 in Charlotte; provides 24-hour road service for semis, box trucks, and trailers across the Charlotte region.",
+    "source_url": "https://www.dieseldoctorsnc.com/"
+  },
+  {
+    "name": "Bradley's Truck Service",
+    "city": "Charlotte",
+    "state": "NC",
+    "city_slug": "charlotte",
+    "state_slug": "nc",
+    "corridors": [
+      "i-85",
+      "i-77"
+    ],
+    "phone": "(704) 596-9277",
+    "website": "https://www.bradleystruckservice.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Commercial Truck Repair",
+      "Towing"
+    ],
+    "coverage_note": "Based in Charlotte; provides 24/7 mobile emergency repair and towing for commercial vehicles.",
+    "source_url": "https://www.bradleystruckservice.com/commercial-truck-repair"
+  },
+  {
+    "name": "Hirt Towing & Recovery",
+    "city": "Harrisburg",
+    "state": "PA",
+    "city_slug": "harrisburg",
+    "state_slug": "pa",
+    "corridors": [
+      "i-81",
+      "i-76"
+    ],
+    "phone": "(717) 596-0955",
+    "website": "https://hirttowing.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Trailer Repair",
+      "Towing"
+    ],
+    "coverage_note": "Based in Duncannon, PA; serves Harrisburg, Carlisle, and the Greater Harrisburg area, including I-81, I-83, and US-22.",
+    "source_url": "https://hirttowing.com/harrisburg-mobile-truck-repair.php"
+  },
+  {
+    "name": "Gomes Fleet Services",
+    "city": "Harrisburg",
+    "state": "PA",
+    "city_slug": "harrisburg",
+    "state_slug": "pa",
+    "corridors": [
+      "i-81",
+      "i-76"
+    ],
+    "phone": "(267) 726-1712",
+    "website": "https://www.gomesfleetservices.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Truck Repair",
+      "Trailer Repair",
+      "Semi Tire & Wheel",
+      "Air Brakes",
+      "DOT Inspections"
+    ],
+    "coverage_note": "Mobile-only service across Pennsylvania, New Jersey, and Delaware; Harrisburg is among its listed service areas.",
+    "source_url": "https://www.gomesfleetservices.com/"
+  },
+  {
+    "name": "El Vaquero Truck Service",
+    "city": "Laredo",
+    "state": "TX",
+    "city_slug": "laredo",
+    "state_slug": "tx",
+    "corridors": [
+      "i-35"
+    ],
+    "phone": "(956) 413-5425",
+    "website": "https://www.elvaquerotruckservice.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Semi Truck Repair",
+      "Diesel Engine Repair",
+      "Trailer Repair"
+    ],
+    "coverage_note": "Based in Laredo, TX; provides 24/7 mobile semi truck repair and semi trailer repair.",
+    "source_url": "https://www.elvaquerotruckservice.com/"
+  },
+  {
+    "name": "Laredo On-Site Truck Repair",
+    "city": "Laredo",
+    "state": "TX",
+    "city_slug": "laredo",
+    "state_slug": "tx",
+    "corridors": [
+      "i-35"
+    ],
+    "phone": "(956) 300-0548",
+    "website": "https://laredotruckrepair.com/",
+    "hours": "24/7",
+    "services": [
+      "24/7 Roadside Dispatch",
+      "Mobile Diesel Repair",
+      "Engine Diagnostics",
+      "Trailer Repair",
+      "Brake Repair",
+      "Electrical Repair"
+    ],
+    "coverage_note": "Provides on-site and emergency roadside truck repair in Laredo, TX.",
+    "source_url": "https://laredotruckrepair.com/"
+  }
+]
